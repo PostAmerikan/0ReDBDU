@@ -1,0 +1,19 @@
+"a" = (/turf/grass,/area)
+"b" = (/obj/hud/hair_style_changer_down,/turf/grass,/area)
+"c" = (/obj/hud/hair_style_changer_up,/turf/grass,/area)
+"d" = (/mob/NPC/race_selection_npc,/turf/grass,/area)
+"e" = (/mob/NPC/gene_selection_npc,/turf/grass,/area)
+"f" = (/mob/combatant/NPC,/turf/grass,/area)
+
+(1,1,1) = {"
+bcadeaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaafaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+aaaaaaaaaa
+"}

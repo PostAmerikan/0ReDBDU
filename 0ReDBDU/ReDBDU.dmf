@@ -1,0 +1,78 @@
+macro "macro"
+	elem 
+		name = "North+REP"
+		command = ".north"
+	elem 
+		name = "South+REP"
+		command = ".south"
+	elem 
+		name = "East+REP"
+		command = ".east"
+	elem 
+		name = "West+REP"
+		command = ".west"
+	elem 
+		name = "Northeast+REP"
+		command = ".northeast"
+	elem 
+		name = "Northwest+REP"
+		command = ".northwest"
+	elem 
+		name = "Southeast+REP"
+		command = ".southeast"
+	elem 
+		name = "Southwest+REP"
+		command = ".southwest"
+	elem 
+		name = "Center+REP"
+		command = ".center"
+
+
+menu "menu"
+	elem 
+		name = "&Quit"
+		command = ".quit"
+		category = "&File"
+		saved-params = "is-checked"
+
+
+window "main"
+	elem "main"
+		type = MAIN
+		pos = 247,25
+		size = 900x608
+		anchor1 = -1,-1
+		anchor2 = -1,-1
+		background-color = none
+		is-default = true
+		border = line
+		saved-params = "pos;size;is-minimized;is-maximized"
+		macro = "macro"
+		menu = "menu"
+		outer-size = 908x679
+		inner-size = 900x626
+	elem "info1"
+		type = INFO
+		pos = 608,-1
+		size = 290x334
+		anchor1 = 68,2
+		anchor2 = 99,57
+		saved-params = ""
+		tab-background-color = none
+	elem "output1"
+		type = OUTPUT
+		pos = 606,336
+		size = 290x268
+		anchor1 = 68,60
+		anchor2 = 99,99
+		is-default = true
+		border = line
+		saved-params = "max-lines"
+	elem "map1"
+		type = MAP
+		pos = 0,0
+		size = 608x608
+		anchor1 = 1,2
+		anchor2 = 67,100
+		saved-params = "zoom;letterbox;zoom-mode"
+

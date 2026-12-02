@@ -1,0 +1,41 @@
+// DM Environment file for ReDBDU.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+#define FILE_DIR "Base"
+#define FILE_DIR "Base/Human"
+#define FILE_DIR "Base/Human/Female"
+#define FILE_DIR "Base/Human/Male"
+#define FILE_DIR "Base/Namekian"
+#define FILE_DIR "Base/Saiyan"
+#define FILE_DIR "CreationAssets"
+#define FILE_DIR "Icons"
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "ReDBDU.dmf"
+#include "Code\00_Defines.dm"
+#include "Code\01_Procs.dm"
+#include "Code\02_World.dm"
+#include "Code\03_Mob.dm"
+#include "Code\04_Verbs.dm"
+#include "Code\05_Overlays.dm"
+#include "Code\06_Turfs.dm"
+#include "Code\07_Objects.dm"
+#include "Code\08_Species.dm"
+#include "Code\09_Traits.dm"
+#include "Code\10_Talents.dm"
+#include "Code\11_HUD.dm"
+#include "Code\12_Creation.dm"
+#include "Maps\00_Login.dmm"
+#include "Maps\01_Testing.dmm"
+// END_INCLUDE
+

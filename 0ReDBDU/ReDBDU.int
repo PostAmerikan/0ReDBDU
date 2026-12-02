@@ -1,0 +1,12 @@
+// BEGIN_INTERNALS
+/*
+MAP_ZOOM: 1.000
+LAST_COMPILE_TIME: 1791444508
+DIR: Base Code CreationAssets Icons Maps 
+AUTO_FILE_DIR: ON
+MAP_ICON_TYPE: 0
+LAST_COMPILE_VERSION: 514.1589
+WINDOW: Code\03_Mob.dm;Code\04_Verbs.dm;Code\08_Species.dm;Code\00_Defines.dm;Code\11_HUD.dm;Icons\HUD.dmi;ReDBDU.dme;Code\07_Objects.dm;Code\10_Talents.dm;Code\12_Creation.dm;Code\02_World.dm;Maps\00_Login.dmm
+FILE: Code\12_Creation.dm
+*/
+// END_INTERNALS
